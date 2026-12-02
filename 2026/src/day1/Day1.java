@@ -1,6 +1,5 @@
 package src.day1;
 
-import java.nio.file.Path;
 import java.util.Comparator;
 import java.util.Map;
 import java.util.stream.Collectors;
