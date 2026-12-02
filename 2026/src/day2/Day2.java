@@ -3,14 +3,14 @@ package src.day2;
 import java.util.ArrayList;
 import java.util.List;
 
-import src.Helpers;
+import src.Util;
 
 public class Day2 {
 
     private record Longest(String character, int length) {}
 
     private static String waypoints = "roygbv";
-    private static String program = Helpers.readAll("day2/in.txt");
+    private static String program = Util.asString("day2/in.txt");
 
     public static void main(String[] args) {
 

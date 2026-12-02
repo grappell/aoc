@@ -4,13 +4,13 @@ import java.util.Comparator;
 import java.util.Map;
 import java.util.stream.Collectors;
 
-import src.Helpers;
+import src.Util;
 
 public class Day1 {
     public static void main(String[] args) {
 
-        var counts = Helpers
-            .readLines("/day1/in.txt")
+        var counts = Util
+            .asLines("/day1/in.txt")
             .stream()
             .collect(Collectors.groupingBy(Integer::parseInt, Collectors.counting()));
         
