@@ -6,8 +6,8 @@ import java.nio.file.Path;
 import java.util.List;
 
 public class Helpers {
-    public static String readAll(Path p) {
-        p = modifyPath(p);
+    public static String readAll(String path) {
+        Path p = Path.of("./src/" + path);
         try {
             return Files.readString(p);
         } catch (IOException e) {
@@ -18,8 +18,8 @@ public class Helpers {
         }
     }
 
-    public static List<String> readLines(Path p) {
-        p = modifyPath(p);
+    public static List<String> readLines(String path) {
+        Path p = Path.of("./src/" + path);
         try {
             return Files.readAllLines(p);
         } catch (IOException e) {
@@ -30,7 +30,4 @@ public class Helpers {
         }
     }
 
-    private static Path modifyPath(Path origin) {
-        return Path.of("./src" + origin.toString());
-    }
 }

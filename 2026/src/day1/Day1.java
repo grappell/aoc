@@ -11,7 +11,7 @@ public class Day1 {
     public static void main(String[] args) {
 
         var counts = Helpers
-            .readLines(Path.of("/day1/in.txt"))
+            .readLines("/day1/in.txt")
             .stream()
             .collect(Collectors.groupingBy(Integer::parseInt, Collectors.counting()));
         
@@ -26,6 +26,6 @@ public class Day1 {
             .reduce(Math::multiplyExact).orElse(0);
         
         System.out.println("Largest: " + largest + " - Smallest: " + smallest);
-        
+
     }
 }
