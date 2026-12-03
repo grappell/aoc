@@ -6,4 +6,5 @@ Solutions and notes for [Advent of Code 2026](https://adventofcode.com/2026).
 
 | Day | Part 1 | Part 2 |
 | --- | --- | --- |
-| 01 | — | — |
+| 01 | ✅ | ✅ |
+| 02 | ✅ | ✅ |
